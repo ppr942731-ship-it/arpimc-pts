@@ -1,0 +1,2 @@
+[2026-12-03T05:06:40.354Z] {"timestamp":1796274399724,"kind":"scroll","url":"http://127.0.0.1:8328/","viewport":{"width":1280,"height":720},"payload":{"scrollX":0,"scrollY":277,"documentHeight":997,"viewportHeight":720}}
+[2026-12-03T05:07:13.709Z] {"timestamp":1796274432950,"kind":"scroll","url":"http://127.0.0.1:8328/","viewport":{"width":1280,"height":720},"payload":{"scrollX":0,"scrollY":277,"documentHeight":997,"viewportHeight":720}}
